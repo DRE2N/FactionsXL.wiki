@@ -1,0 +1,5 @@
+## Monarchies
+
+## Republics
+
+## Theocracies
