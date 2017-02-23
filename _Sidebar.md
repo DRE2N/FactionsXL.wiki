@@ -5,7 +5,9 @@
 * [Member commands](member-commands)
 * [Creating a faction](creating-a-faction)
 * [Admin and mod commands](admin-and-mod-commands)
+* [Government types](government-types)
 * [Diplomacy](diplomacy)
+* [Territory](territory)
 * [Economy](economy)
 * [War](war)
 
