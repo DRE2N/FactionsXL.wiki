@@ -12,7 +12,8 @@
 * [War](war)
 
 ### Administrator's guide
-* [General information](general-information)
+* [General information](../../blob/master/README.md)
+* [Changelog](changelog)
 * [Administrator commands](administrator-commands)
 * [Configuration](configuration)
 * [Permissions](permissions)
