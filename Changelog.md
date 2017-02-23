@@ -12,6 +12,7 @@
   * /f show command now supports player names
   * Improved relations
     * Personal union checks
+  * Translatable resource names
 * Bugfixes:
   * Fixed /f show permissions
   * Fixed /f show relation list
