@@ -9,11 +9,13 @@
 ## Alpha
 ### 0.0.2
 * New features:
+  * /f show command now supports player names
   * Improved relations
     * Personal union checks
 * Bugfixes:
   * Fixed /f show permissions
   * Fixed /f show relation list
+  * Fixed /f createVassal exception
   * ...and more
 
 ### 0.0.1
