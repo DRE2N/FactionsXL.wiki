@@ -16,6 +16,7 @@
   * Fixed /f show permissions
   * Fixed /f show relation list
   * Fixed /f createVassal exception
+  * Mother faction leaders cannot become their own vassal anymore
   * ...and more
 
 ### 0.0.1
