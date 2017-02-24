@@ -12,6 +12,12 @@
   * /f show command now supports player names
   * Improved relations
     * Personal union checks
+    * /f ally command
+    * /f oath command
+    * /f neutral command
+    * /f unite command
+    * /f vassalize command
+    * Basic real unions
   * Translatable resource names
 * Bugfixes:
   * Fixed /f show permissions
