@@ -25,7 +25,7 @@
   * Fixed /f createVassal exception
   * Mother faction leaders cannot become their own vassal anymore
   * /f setGovernment is now registered correctly
-  * ...and more
+  * Fixed some problems with relations / /f relation
 
 ### 0.0.1
 * Initial release
