@@ -12,6 +12,7 @@
   * Overhauled scoreboards and nametags
 * Bugfixes:
   * Fixed save NPE
+  * Fixed FPlayer#getPrefix() NPE
 
 ### 0.0.2
 * New features:
