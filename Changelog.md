@@ -8,6 +8,8 @@
 # History
 ## Alpha
 ### 0.0.3
+* Code changes:
+  * Overhauled scoreboards and nametags
 * Bugfixes:
   * Fixed save NPE
 
