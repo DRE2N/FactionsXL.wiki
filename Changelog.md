@@ -7,6 +7,10 @@
 
 # History
 ## Alpha
+### 0.0.3
+* Bugfixes:
+  * Fixed save NPE
+
 ### 0.0.2
 * New features:
   * /f show command now supports player names
