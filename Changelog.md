@@ -7,6 +7,12 @@
 
 # History
 ## Alpha
+### 0.0.4
+* Code changes:
+  * ItemUtil now uses reflection to handle server internals (=> version independent)
+* New features:
+  * Backwards compatibility for Spigot 1.9+
+
 ### 0.0.3
 * Code changes:
   * Overhauled scoreboards and nametags
