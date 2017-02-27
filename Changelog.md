@@ -7,6 +7,15 @@
 
 # History
 ## Alpha
+### 0.0.5
+* New features:
+  * LWC registrations in territory claimed by another faction is now forbidden
+* Bugfixes:
+  * Fixed FMob check NPE
+  * fxl.scoreboard is now true by default
+  * Fixed scoreboard NPE after reload
+  * Fixed entity protection message
+
 ### 0.0.4
 * Code changes:
   * ItemUtil now uses reflection to handle server internals (=> version independent)
