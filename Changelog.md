@@ -8,13 +8,19 @@
 # History
 ## Alpha
 ### 0.0.5
+* Code changes:
+  * Added RelationParticipator interface
+  * Reworked some placeholders
 * New features:
   * LWC registrations in territory claimed by another faction is now forbidden
+  * Home holograms
 * Bugfixes:
   * Fixed FMob check NPE
   * fxl.scoreboard is now true by default
   * Fixed scoreboard NPE after reload
   * Fixed entity protection message
+  * Fixed /f claim in wilderness
+  * Fixed /f list click listener after /f reload ()
 
 ### 0.0.4
 * Code changes:
