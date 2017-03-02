@@ -30,7 +30,7 @@
   * Fixed scoreboard NPE after reload
   * Fixed entity protection message
   * Fixed /f claim in wilderness
-  * Fixed /f list click listener after /f reload ()
+  * Fixed /f list click listener after /f reload
 
 ### 0.0.4
 * Code changes:
