@@ -12,14 +12,14 @@
 * [War](war)
 
 ### Administrator's guide
-* [General information](../../blob/master/README.md)
+* [General information](../blob/master/README.md)
 * [Changelog](changelog)
 * [Administrator commands](administrator-commands)
 * [Configuration](configuration)
 * [Permissions](permissions)
 
 ### Developer's guide
-* [License](https://github.com/DRE2N/FactionsXL/blob/master/LICENSE)
+* [License](..L/blob/master/LICENSE)
 * [API tutorial](api-tutorial)
 * [JavaDoc](http://feuerstern.bplaced.net/javadocs/fxl/)
 * [Contributions](contributions)
