@@ -1,7 +1,7 @@
 
 ***
 
-1. /f regions
+1. [/f regions](#/f-regions)
   * 1. [create](#create)
   * 2. [delete](#delete)
   * 3. [addChunk](#addChunk)
@@ -14,7 +14,7 @@
   * 10. [addClaim](#addClaim)
   * 11. [removeClaim](#removeClaim)
 
-2. /f payday
+2. [/f payday](/f-payday)
 
 ***
 
