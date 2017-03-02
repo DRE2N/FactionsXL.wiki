@@ -7,6 +7,9 @@
 
 # History
 ## Alpha
+### 0.0.7
+* New features:
+  * Power
 
 ### 0.0.6
 * New features:
