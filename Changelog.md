@@ -7,6 +7,14 @@
 
 # History
 ## Alpha
+
+### 0.0.6
+* New features:
+  * Better territory protection
+* Bugfixes:
+  * Fixed /f regions addChunk with region name
+  * Fixed relation alias commands
+
 ### 0.0.5
 * Code changes:
   * Added RelationParticipator interface
