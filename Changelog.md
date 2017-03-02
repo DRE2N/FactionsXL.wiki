@@ -11,6 +11,7 @@
 ### 0.0.6
 * New features:
   * Better territory protection
+  * fxl.bypass permission for admins
 * Bugfixes:
   * Fixed /f regions addChunk with region name
   * Fixed relation alias commands
