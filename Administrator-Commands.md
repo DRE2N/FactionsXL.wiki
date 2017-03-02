@@ -14,7 +14,7 @@
   * 10. [addClaim](#addClaim)
   * 11. [removeClaim](#removeClaim)
 
-2. [/f payday](f-payday)
+2. [/f payday](#f-payday)
 
 ***
 
