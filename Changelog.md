@@ -14,6 +14,7 @@
 * Bugfixes:
   * Fixed /f regions addChunk with region name
   * Fixed relation alias commands
+  * Fixed /f home progress bar
 
 ### 0.0.5
 * Code changes:
