@@ -16,6 +16,8 @@
 
 2. [/f payday](#f-payday)
 
+3. [/f setPower](#f-setpower)
+
 ***
 
 ## /f regions
