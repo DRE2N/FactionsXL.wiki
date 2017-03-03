@@ -47,3 +47,8 @@
 The **payday command** simulates a passed day. This means that trade actions and province income are calculated.
 
 You can also simulate multiple passed days with `/f payday [amount of days]`.
+
+## /f setPower
+`/f setPower [player] [value]`
+
+Sets a player's power to a specific value.
