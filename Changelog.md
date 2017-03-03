@@ -13,6 +13,7 @@
   - [ ] Configurable resource prices
   - [ ] Import / export resources
   - [ ] Stability & prestige
+  - [ ] Charge for some claiming, faction creation and relations
 
 # History
 ## Alpha
