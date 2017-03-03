@@ -1,9 +1,18 @@
 # Upcoming
-## Beta
-### 0.1
-* Code changes:
+## Release
+# 1.0
 * New features:
-* Bugfixes:
+  - [ ] Dynasties
+  - [ ] Elections (republic)
+  - [ ] Ideas
+  - [ ] Trade leagues
+  - [ ] Federations
+  - [ ] War
+  - [ ] Villager sympathy system
+  - [ ] Resource system
+  - [ ] Configurable resource prices
+  - [ ] Import / export resources
+  - [ ] Stability & prestige
 
 # History
 ## Alpha
