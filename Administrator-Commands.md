@@ -19,12 +19,19 @@
 ***
 
 ## /f regions
+The **/f regions** command allows admins to setup regions.
 
 ### create
+`/f regions create [name]`
+
+Creates a new region at the player's current position with the specified name.
 
 ### delete
 
 ### addChunk
+`/f regions addChunk [name or ID]`
+
+Adds the chunk at the player's current position to the specified region.
 
 ### removeChunk
 
