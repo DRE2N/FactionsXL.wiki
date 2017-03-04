@@ -3,7 +3,10 @@
 ### 1.0
 * New features:
   * Ideas
+  * Events (API)
+  * PlaceholderAPI integration
 
+## Beta
 ### War update
 * New features
   * Coalitions
