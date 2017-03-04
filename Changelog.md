@@ -2,20 +2,32 @@
 ## Release
 ### 1.0
 * New features:
-  - [ ] Dynasties
-  - [ ] Elections (republic)
-  - [ ] Ideas
-  - [ ] Trade leagues
-  - [ ] Federations
-  - [ ] War
-  - [ ] Villager sympathy system
-  - [ ] Resource system
-  - [ ] Configurable resource prices
-  - [ ] Import / export resources
-  - [ ] Stability & prestige
-  - [ ] Charge for claiming, faction creation and relations
+  * Dynasties
+  * Elections (republic)
+  * Ideas
+  * Trade leagues
+  * Federations
+  * War
+  * Villager sympathy system
+  * Resource system
+  * Configurable resource prices
+  * Import / export resources
+  * Stability & prestige
 
 # History
+## Beta
+### 0.1
+* New features:
+  * Charge for:
+    * Claiming land
+    * Creating new factions
+    * Creating vassals
+    * Home warp
+    * Relations
+  * Finish Dynmap integration
+    * Correct usage of placeholders
+    * Fetch values from config
+
 ## Alpha
 ### 0.0.7
 * New features:
