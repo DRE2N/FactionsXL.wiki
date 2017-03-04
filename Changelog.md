@@ -10,6 +10,7 @@
 ### War update
 * New features
   * Coalitions
+  * Casus Belli
   * Call to arms
   * War demands and peace treaties
   * translatio imperii
