@@ -32,7 +32,7 @@
 
 ### Welfare update
 * New features:
-  * Villager sympathy system
+  * Villager sympathy and consume system
   * Stability
 
 ### Economy update
