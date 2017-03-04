@@ -2,20 +2,45 @@
 ## Release
 ### 1.0
 * New features:
-  * Dynasties
-  * Elections (republic)
   * Ideas
-  * Trade leagues
+
+### War update
+* New features
+  * Coalitions
+  * Call to arms
+  * War demands and peace treaties
+  * translatio imperii
+  * ...
+
+### Government update
+* New features:
   * Federations
-  * War
+    * Automatic relations similar to alliances between group members
+    * Federation chat
+    * Dynmap layer
+  * Trade leagues
+    * Free trade for trade league members
+    * Trade league chat
+    * Dynmap layer
+  * Government types
+    * Republic
+      * Elections
+    * Monarchy
+    * Theocracy
+  * Dynasties
+    * Prestige values
+
+### Welfare update
+* New features:
   * Villager sympathy system
+  * Stability
+
+### Economy update
+* New features:
   * Resource system
   * Configurable resource prices
   * Import / export resources
-  * Stability & prestige
 
-# History
-## Beta
 ### 0.1
 * New features:
   * Charge for:
@@ -28,6 +53,7 @@
     * Correct usage of placeholders
     * Fetch values from config
 
+# History
 ## Alpha
 ### 0.0.7
 * New features:
