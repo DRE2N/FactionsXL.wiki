@@ -46,6 +46,8 @@
   * Import / export resources
   * Region core / claim system
 
+# History
+## Beta
 ### 0.1
 * New features:
   * Charge for:
@@ -58,7 +60,6 @@
     * Correct usage of placeholders
     * Fetch values from config
 
-# History
 ## Alpha
 ### 0.0.7
 * New features:
