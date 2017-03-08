@@ -44,6 +44,7 @@
   * Resource system
   * Configurable resource prices
   * Import / export resources
+  * Region core / claim system
 
 ### 0.1
 * New features:
