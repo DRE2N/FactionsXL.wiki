@@ -39,7 +39,7 @@
   * Villager sympathy and consume system
   * Stability
 
-### Economy update
+### 0.2
 * New features:
   * Resource system
   * Configurable resource prices
