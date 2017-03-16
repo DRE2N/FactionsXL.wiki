@@ -14,6 +14,7 @@
   * Call to arms
   * War demands and peace treaties
   * translatio imperii
+  * Region core / claim system
   * ...
 
 ### Government update
@@ -44,7 +45,6 @@
   * Resource system
   * Configurable resource prices
   * Import / export resources
-  * Region core / claim system
 
 # History
 ## Beta
