@@ -41,10 +41,14 @@
   * Stability
 
 ### 0.2
+* Code changes:
+  * Reorganized commands (FCommand)
+  * Updated to BRCommons 2.0
 * New features:
   * Resource system
   * Configurable resource prices
   * Import / export resources
+  * Command aliases
 
 # History
 ## Beta
