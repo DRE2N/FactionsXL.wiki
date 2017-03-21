@@ -40,6 +40,8 @@
   * Villager sympathy and consume system
   * Stability
 
+# History
+## Beta
 ### 0.2
 * Code changes:
   * Reorganized commands (FCommand)
@@ -50,8 +52,6 @@
   * Import / export resources
   * Command aliases
 
-# History
-## Beta
 ### 0.1
 * New features:
   * Charge for:
