@@ -51,6 +51,8 @@
   * Configurable resource prices
   * Import / export resources
   * Command aliases
+* Bugfixes:
+  * Fixed NPE on death
 
 ### 0.1
 * New features:
