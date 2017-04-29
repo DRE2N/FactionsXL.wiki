@@ -1,6 +1,6 @@
 ```
 # Do not change this!
-configVersion: 3
+configVersion: 4
 
 # The name of the language file (without .yml extension)
 language: english
@@ -10,6 +10,10 @@ dayLength: 24.0
 
 # The maximum amount of idea groups per faction
 maxIdeaGroups: 2
+
+# The default manpower modifier for new factions
+# Factions may get more manpower because of an idea
+defaultManpowerModifier: 1.0
 
 # If economy features should be used
 economyEnabled: true
