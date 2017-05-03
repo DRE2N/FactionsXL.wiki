@@ -15,6 +15,9 @@ maxIdeaGroups: 2
 # Factions may get more manpower because of an idea
 defaultManpowerModifier: 1.0
 
+# The percentage the resource saturation can increase or decrease per day
+saturationPerDay: 10
+
 # If economy features should be used
 economyEnabled: true
 
