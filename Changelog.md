@@ -36,6 +36,8 @@
     * Prestige values
 
 ### Welfare update
+* Code changes:
+  * Compiled against DRECommons 3.0
 * New features:
   * Villager sympathy and consume system
   * Stability
