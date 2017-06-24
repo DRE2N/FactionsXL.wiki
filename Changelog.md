@@ -35,15 +35,27 @@
   * Dynasties
     * Prestige values
 
-### Welfare update
+# History
+## Beta
+### 0.3
 * Code changes:
   * Compiled against DRECommons 3.0
+  * Compiled with Java 8
+  * Added own handler for commands (FCommand)
 * New features:
   * Villager sympathy and consume system
   * Stability
+  * Resource income is now configurable
+  * Improved /f region and /f show commands
+  * Trade GUI improvements
+  * Command aliases
+* Bugfixes:
+  * Region claims are now loaded
+  * Fixed fetching a resource from its icon
+  * RIDERS added to MILITARY category
+  * Resource icons are now cloned when used
+  * Fixed an NPE with page GUIs
 
-# History
-## Beta
 ### 0.2
 * Code changes:
   * Reorganized commands (FCommand)
