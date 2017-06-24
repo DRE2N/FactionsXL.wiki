@@ -37,6 +37,11 @@
 
 # History
 ## Beta
+## 0.3.1
+* Bugfixes:
+  * Fixed scoreboard NPE
+  * Fixed hasFaction() check
+
 ### 0.3
 * Code changes:
   * Compiled against DRECommons 3.0
