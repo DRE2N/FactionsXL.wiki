@@ -37,6 +37,12 @@
 
 # History
 ## Beta
+### 0.3.3
+* New features:
+  * Optional public chat
+  * "unclaimable: true/false" node for provinces
+  * Faction creation bulls
+
 ### 0.3.2
 * New features:
   * Commands now automatically use the player's faction if they don't specify one
