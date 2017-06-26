@@ -37,7 +37,13 @@
 
 # History
 ## Beta
-## 0.3.1
+### 0.3.2
+* New features:
+  * Commands now automatically use the player's faction if they don't specify one
+  * Splitted /f regions into /f regions and /f world
+  * Added short tags
+
+### 0.3.1
 * Bugfixes:
   * Fixed scoreboard NPE
   * Fixed hasFaction() check
