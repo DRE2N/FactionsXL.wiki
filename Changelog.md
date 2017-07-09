@@ -37,6 +37,17 @@
 
 # History
 ## Beta
+### 0.4
+* Code changes:
+  * The board is now splitted in multiple region save files
+  * Region loading performance improvements
+  * Fixed /f region AE
+* New features:
+  * Faction / region map update intervals are now configurable
+* Bugfixes:
+  * Fixed a few commands and their permissions
+  * Fixed faction admin check inconsistencies
+
 ### 0.3.3
 * New features:
   * Optional public chat
