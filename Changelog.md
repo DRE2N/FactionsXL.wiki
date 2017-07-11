@@ -37,6 +37,10 @@
 
 # History
 ## Beta
+### 0.4.1
+* New features:
+  * Added auto backup task
+
 ### 0.4
 * Code changes:
   * The board is now splitted in multiple region save files
