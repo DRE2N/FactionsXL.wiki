@@ -37,6 +37,11 @@
 
 # History
 ## Beta
+### 0.4.2
+* Bugfixes:
+  * Now uses PlayerCollection to fix some inconsistencies
+  * Load LWC integration properly
+
 ### 0.4.1
 * New features:
   * Added auto backup task
