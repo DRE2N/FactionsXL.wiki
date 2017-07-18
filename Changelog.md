@@ -37,7 +37,11 @@
 
 # History
 ## Beta
-### 0.4.2
+### 0.4.4
+* Code changes:
+  * Inefficient placeholders are only replaced when needed
+
+### 0.4.3 / 0.4.2
 * Bugfixes:
   * Now uses PlayerCollection to fix some inconsistencies
   * Load LWC integration properly
