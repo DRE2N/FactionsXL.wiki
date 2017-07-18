@@ -40,6 +40,8 @@
 ### 0.4.4
 * Code changes:
   * Inefficient placeholders are only replaced when needed
+* Bugfixes:
+  * LORD now allows building
 
 ### 0.4.3 / 0.4.2
 * Bugfixes:
