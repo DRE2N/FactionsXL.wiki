@@ -37,6 +37,13 @@
 
 # History
 ## Beta
+### 0.4.5
+* Code changes:
+  * The last region is now cached -> less resource usage when a player moves
+  * Compiled against DRECommons 3.1.2
+* Bug fixes:
+  * No more shadow regions in other worlds
+
 ### 0.4.4
 * Code changes:
   * Inefficient placeholders are only replaced when needed
