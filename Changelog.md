@@ -37,6 +37,10 @@
 
 # History
 ## Beta
+### 0.4.6
+* New features:
+  * A few new protections
+
 ### 0.4.5
 * Code changes:
   * The last region is now cached -> less resource usage when a player moves
