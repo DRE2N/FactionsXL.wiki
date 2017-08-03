@@ -37,6 +37,11 @@
 
 # History
 ## Beta
+### 0.4.7
+* Bugfixes:
+  * Faction mods may not change the titles of players of other factions anymore
+  * Color codes are now forbidden in titles, descs & tags
+
 ### 0.4.6
 * New features:
   * A few new protections
