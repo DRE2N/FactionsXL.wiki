@@ -37,6 +37,10 @@
 
 # History
 ## Beta
+### 0.4.8
+* Bugfixes:
+  * Fixed /f admin permissions
+
 ### 0.4.7
 * Bugfixes:
   * Faction mods may not change the titles of players of other factions anymore
