@@ -37,6 +37,10 @@
 
 # History
 ## Beta
+### 0.4.9:
+* New features:
+  * Local chat
+
 ### 0.4.8
 * Bugfixes:
   * Fixed /f admin permissions
