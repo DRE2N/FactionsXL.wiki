@@ -37,6 +37,13 @@
 
 # History
 ## Beta
+### 0.4.10:
+* New features:
+  * Some further info for /f show
+  * Territory PvP shields, adjustable PvP protection and capital only PvP protection
+* Bugfixes:
+  * Fixed /f neutral persistence
+
 ### 0.4.9:
 * New features:
   * Local chat
