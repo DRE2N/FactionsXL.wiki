@@ -37,6 +37,18 @@
 
 # History
 ## Beta
+### 0.5:
+* Code changes:
+  - [x] Compiled against DRECommons 3.1.3
+* New features:
+  - [ ] War system
+  - [x] Better debugging
+  - [x] Diplomacy inheritance for vassals
+* Bugfixes:
+  - [x] Fixed faction ID generation
+  - [x] Fixed new PvP rules
+  - [x] Fixed FactionCache#getByChunk() and #getByLocation()
+
 ### 0.4.10:
 * New features:
   * Some further info for /f show
