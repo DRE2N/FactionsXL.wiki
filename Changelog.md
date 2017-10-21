@@ -42,7 +42,7 @@
   - [x] Compiled against DRECommons 3.1.3
 * New features:
   - [ ] War system
-  - [x] Better debugging
+  - [x] Better debugging and error handling
   - [x] Diplomacy inheritance for vassals
 * Bugfixes:
   - [x] Fixed faction ID generation
