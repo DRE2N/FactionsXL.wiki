@@ -44,6 +44,7 @@
   - [ ] War system
   - [x] Better debugging and error handling
   - [x] Diplomacy inheritance for vassals
+  - [x] Player homes
 * Bugfixes:
   - [x] Fixed faction ID generation
   - [x] Fixed new PvP rules
