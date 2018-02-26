@@ -19,7 +19,7 @@
 * [Permissions](permissions)
 
 ### Developer's guide
-* [License](..L/blob/master/LICENSE)
+* [License](../blob/master/LICENSE)
 * [API tutorial](api-tutorial)
 * [JavaDoc](http://feuerstern.bplaced.net/javadocs/fxl/)
 * [Contributions](contributions)
