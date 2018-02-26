@@ -14,7 +14,7 @@
 ### Administrator's guide
 * [General information](../blob/master/README.md)
 * [Changelog](changelog)
-* [Administrator commands](administrator-commands)
+* [Server admin commands](server-admin-commands)
 * [Configuration](configuration)
 * [Permissions](permissions)
 
