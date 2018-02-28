@@ -10,7 +10,7 @@
 | **world,w ...** | **player** | **world** | **World management commands** |
 | w createProvince,create,c [name] | "" | "" | Creates a new province in the sender's chunk |
 | w deleteProvince,delete,d ([province=position*]) | "" | "" | Deletes a province |
-| w addChunk,add,a ([radius,r [radius]/line,l [length]/auto,a]) (-override) | "" | "" | Adds chunks to a province. If "-override" is added, holdership of chunks in the radius or line length will be overriden |
+| w addChunk,add,a ([radius,r [radius] / line,l [length] / auto,a]) (-override) | "" | "" | Adds chunks to a province. If "-override" is added, holdership of chunks in the radius or line length will be overriden |
 | w removeChunk,remove,r | "" | "" | Removes chunk from its province |
 | w renameProvince,rename,n ([province=position]) [new name] | "" | "" | Renames a province |
 | w setType,t ([province=position]) [type] | "" | "" | Changes the type of a province |
